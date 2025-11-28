@@ -1,0 +1,27 @@
+{
+    "light": {
+     "primaryTextColor" :"Color(0xFF2C2C2C)",
+    "secondary" : "Color(0xFFD9B700)",
+    "primaryColor" : "Color(0xFFFFEF99)",
+    "outlinePrimary" :"Color(0xFF7D6824)",
+    "outlineSecondary" :"Color(0xFFFAD75B)",
+    "carouselColor" : "Color(0xFFD4A574)",
+    "background" : "Color(0xFFFFD700)",
+   " border" : "Color(0xFFBCA800)"
+   },
+    "dark": {
+        "primaryColor":"Color(0xFF67A394)",
+        "secondary":"Color(0xFF007658)",
+        "carouselColor": "Color(0xFF007658)",
+        "colorOne" : "Color(0xFFB78E22)",
+        "colorTwo" : "Color(0xFFECCB58)",
+        "colorThree" : "Color(0xFFFFDE6D)",
+       "colorFour" :"Color(0xFFECCB58)",
+       "colorFive" : "Color(0xFFB78E22)",
+       "outlinePrimary" :"Color(0xFF7D6824)",
+    "outlineSecondary" :"Color(0xFFFAD75B)",
+     "background" : "Color(0xFF007658)",
+     "carouselColor":"Color(0xFFFFD700)",
+   " border" : "Color(0xFFBCA800)"
+ }
+  }

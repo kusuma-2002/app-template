@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>210010519557-npfj8e15kbl6kijfjnpls0rm0mfbj391.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.210010519557-npfj8e15kbl6kijfjnpls0rm0mfbj391</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>210010519557-1s1r4208it1gkqph49jb268qjke93pna.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyAJ4-D3HKe0IYTVbwWh8qSdqaRU2bRI4lc</string>
+	<key>GCM_SENDER_ID</key>
+	<string>210010519557</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.appifyai.iAmBack</string>
+	<key>PROJECT_ID</key>
+	<string>appify-android-gcp</string>
+	<key>STORAGE_BUCKET</key>
+	<string>appify-android-gcp.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:210010519557:ios:0599ec5b43788f9abe846c</string>
+</dict>
+</plist>

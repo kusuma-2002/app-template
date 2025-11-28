@@ -1,0 +1,20 @@
+{
+    "scaffoldBgColor" : "rgba(10,10,10)",
+    "primaryColor" : "",
+    "primaryLightColor" : "",
+    "textColor" : "",
+    "subtextColor" : "",
+    "inputTextcolor" : "",
+    "iconColor" : "",
+    "deleteColor" : "",
+    "inputTextBoxBorderColor" : "",
+    "backgroundBoxColor" : "",
+    "borderColor" : "",
+    "primaryGradient" : {
+        "begin" : "center",
+        "end" : "top",
+        "colors" : [ "#ffff" , "#000" ],
+        "stops" : [0.512,0.121]
+    }
+
+}

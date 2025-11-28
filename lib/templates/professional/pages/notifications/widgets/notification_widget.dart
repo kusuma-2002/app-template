@@ -1,0 +1,125 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:get/get.dart';
+import 'package:intl/intl.dart';
+import 'package:new_big_boss/templates/professional/widgets/mini_widget.dart';
+
+import '../../../../../constants/color_constants.dart';
+import '../../../../../controller/notification_controller.dart';
+import '../../../../../models/notification_model.dart';
+import '../../../../../models/order_history_model.dart';
+import '../../../widgets/cutom_snackbar.dart';
+import '../../orders/page/orders_details_screen.dart';
+
+class NotificationWidget extends GetView<NotificationController> {
+  final NotificationModel notification;
+  const NotificationWidget({super.key, required this.notification});
+
+  // Future<void> checkOrder() async {
+  //   try {
+  //     final OrderController orderController = Get.find();
+  //     final NotificationController notificationController = Get.find();
+  //     if (notification.orderID > 0) {
+  //       await orderController.getOrderInfo(notification.orderID);
+  //     }
+  //     notificationController
+  //         .updateReadNotification(notification.notificationID);
+  //   } catch (e) {
+  //     CustomLogger.error(e);
+  //   }
+  // }
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: () {
+        overlayLoading(
+          controller.checkOrder(
+            notification: notification,
+            onError: (msg) => overlaySnackBar(message: msg, error: true),
+            onSuccess: (OrderHistoryModel? order) {
+              if (order == null) return;
+              Future.delayed(
+                  const Duration(milliseconds: 100),
+                  () => Get.to(() => OrderDetailsScreen(
+                        order: order,
+                        orderID: order.orderID,
+                        orderStatusCode: order.orderStatus,
+                        orderType: order.orderStatusGroup,
+                      )));
+            },
+          ),
+        );
+      },
+      child: Container(
+        padding: EdgeInsets.symmetric(horizontal: 24.r, vertical: 15.r),
+        decoration: BoxDecoration(
+            border: Border(
+                bottom: BorderSide(
+                    color: Theme.of(context).brightness == Brightness.light
+                        ? ColorConstantsThemeT2.disabledColor.withOpacity(0.9)
+                        : ColorConstantsdarkThemeT2.textColor,
+                    width: 0.2))),
+        child: Semantics(
+          identifier: "btn_notification",
+          button: true,
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              // Container(
+              //   width: 6.r,
+              //   height: 6.r,
+              //   margin: EdgeInsets.only(top: 10.r, right: 15.r),
+              //   decoration: BoxDecoration(
+              //     shape: BoxShape.circle,
+              //     color: Theme.of(context).brightness == Brightness.light
+              //         ? ColorConstantsTheme.textColor
+              //         : ColorConstantsdarkTheme.textColor,
+              //   ),
+              // ),
+              Expanded(
+                  child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Semantics(
+                    enabled: true,
+                    child: Text(notification.notificationMessage,
+                        softWrap: true,
+                        style: TextStyle(
+                            color: !notification.isRead
+                                ? Theme.of(context).brightness ==
+                                        Brightness.light
+                                    ? ColorConstantsThemeT2.textColor
+                                    : ColorConstantsdarkThemeT2.textColor
+                                : Theme.of(context).brightness ==
+                                        Brightness.light
+                                    ? ColorConstantsThemeT2.textColor
+                                    : ColorConstantsdarkThemeT2.textColor,
+                            fontSize: 12.r,
+                            fontWeight: notification.isRead
+                                ? FontWeight.w500
+                                : FontWeight.bold)),
+                  ),
+                  SizedBox(height: 15.r),
+                  Semantics(
+                    enabled: true,
+                    child: Text(
+                      DateFormat("hh:mm a\t\t|\t\tdd/MM/yyyy").format(
+                          DateTime.parse(notification.notificationDate)),
+                      style: TextStyle(
+                          color:
+                              Theme.of(context).brightness == Brightness.light
+                                  ? ColorConstantsThemeT2.subtextColor
+                                  : ColorConstantsdarkThemeT2.subtextColor,
+                          fontSize: 12.r),
+                    ),
+                  ),
+                ],
+              ))
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

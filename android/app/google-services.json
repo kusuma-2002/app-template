@@ -1,0 +1,481 @@
+{
+  "project_info": {
+    "project_number": "210010519557",
+    "project_id": "appify-android-gcp",
+    "storage_bucket": "appify-android-gcp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210010519557:android:f39f7640e8c33da4be846c",
+        "android_client_info": {
+          "package_name": "com.appi_fy_ai.appify"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "210010519557-7k743cgf128h0jt9ndpvjc7cmqu5f71f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appi_fy_ai.appify",
+            "certificate_hash": "4760f08c02055aefa5570080ac6c4f429b688fd4"
+          }
+        },
+        {
+          "client_id": "210010519557-fimbr7ufthiounu70fmvidflj817lm2b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appi_fy_ai.appify",
+            "certificate_hash": "af7c4d50564c7d6ad25ee447901a08cf13311745"
+          }
+        },
+        {
+          "client_id": "210010519557-uhv1rt9asqn6gui8eanvh4gpmakk7kl2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appi_fy_ai.appify",
+            "certificate_hash": "4c120128f9f95246e9465f86bc27e76786d051b5"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJguMBgf1J_DLIeS7IImZr4PckX2mQ4n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "210010519557-d5ksiq87tp91lkjvnuthalala8qocqqp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "210010519557-2a5apf1jjel6t2flpmcbavq020h2bikd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appifyai.beardbro"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210010519557:android:42940efb6ce22dd5be846c",
+        "android_client_info": {
+          "package_name": "com.appi_fy_ai.bakm_lifestyle"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "210010519557-h4m74sj3acq0q0ie478t9b0mr8v1f4li.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appi_fy_ai.bakm_lifestyle",
+            "certificate_hash": "a634d65bbfeea7f959ff8e89f76abbc07d9c3d01"
+          }
+        },
+        {
+          "client_id": "210010519557-ijqn678krdihh5a357da0pkmsfamp4kk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appi_fy_ai.bakm_lifestyle",
+            "certificate_hash": "4760f08c02055aefa5570080ac6c4f429b688fd4"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJguMBgf1J_DLIeS7IImZr4PckX2mQ4n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "210010519557-d5ksiq87tp91lkjvnuthalala8qocqqp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "210010519557-2a5apf1jjel6t2flpmcbavq020h2bikd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appifyai.beardbro"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210010519557:android:d437e009ddc64004be846c",
+        "android_client_info": {
+          "package_name": "com.appifyai.beardBro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "210010519557-3qagod7lp8gma52tl0rpdj9ro5q39bm6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.beardBro",
+            "certificate_hash": "4760f08c02055aefa5570080ac6c4f429b688fd4"
+          }
+        },
+        {
+          "client_id": "210010519557-r1v69uev891b3pnv3cuqo8gj152q9ai8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.beardBro",
+            "certificate_hash": "33d642055324614a4c1c39f649b4eb1262ac2a71"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJguMBgf1J_DLIeS7IImZr4PckX2mQ4n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "210010519557-d5ksiq87tp91lkjvnuthalala8qocqqp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "210010519557-2a5apf1jjel6t2flpmcbavq020h2bikd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appifyai.beardbro"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210010519557:android:c7f365ad5b0ab820be846c",
+        "android_client_info": {
+          "package_name": "com.appifyai.fushciaPinkBoutique"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "210010519557-3oq06gg0b9eqq2gfhdct5ppa2etn0ibo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.fushciaPinkBoutique",
+            "certificate_hash": "4c120128f9f95246e9465f86bc27e76786d051b5"
+          }
+        },
+        {
+          "client_id": "210010519557-hqs7mlgua9rb36q2ojl9dp01tp2uss1a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.fushciaPinkBoutique",
+            "certificate_hash": "4760f08c02055aefa5570080ac6c4f429b688fd4"
+          }
+        },
+        {
+          "client_id": "210010519557-nl89v9saugqeh5unokgt05f4vmkaf55t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.fushciaPinkBoutique",
+            "certificate_hash": "05077ac13a7d6e593b5a0ced72c6a7ddea3dcb94"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJguMBgf1J_DLIeS7IImZr4PckX2mQ4n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "210010519557-d5ksiq87tp91lkjvnuthalala8qocqqp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "210010519557-2a5apf1jjel6t2flpmcbavq020h2bikd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appifyai.beardbro"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210010519557:android:8d94e1ddd128ce22be846c",
+        "android_client_info": {
+          "package_name": "com.appifyai.iAmBack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "210010519557-a4ul7ph40nohmt8ck85vl908j9vsjddi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.iAmBack",
+            "certificate_hash": "4760f08c02055aefa5570080ac6c4f429b688fd4"
+          }
+        },
+        {
+          "client_id": "210010519557-a6mk7s1ehstiech3otqb359d0p7q4k02.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.iAmBack",
+            "certificate_hash": "498e9fea8a9ecdf5ad3b485e7f9ddc32e5571482"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJguMBgf1J_DLIeS7IImZr4PckX2mQ4n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "210010519557-d5ksiq87tp91lkjvnuthalala8qocqqp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "210010519557-2a5apf1jjel6t2flpmcbavq020h2bikd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appifyai.beardbro"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210010519557:android:74f1312bec93f453be846c",
+        "android_client_info": {
+          "package_name": "com.appifyai.jaize"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJguMBgf1J_DLIeS7IImZr4PckX2mQ4n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "210010519557-d5ksiq87tp91lkjvnuthalala8qocqqp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "210010519557-2a5apf1jjel6t2flpmcbavq020h2bikd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appifyai.beardbro"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210010519557:android:6e070fce512452ebbe846c",
+        "android_client_info": {
+          "package_name": "com.appifyai.knotnNeedle"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "210010519557-oqu93jssok532lv49vi8ob68hj601gnq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.knotnNeedle",
+            "certificate_hash": "4760f08c02055aefa5570080ac6c4f429b688fd4"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJguMBgf1J_DLIeS7IImZr4PckX2mQ4n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "210010519557-d5ksiq87tp91lkjvnuthalala8qocqqp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "210010519557-2a5apf1jjel6t2flpmcbavq020h2bikd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appifyai.beardbro"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210010519557:android:765eec108634aa7cbe846c",
+        "android_client_info": {
+          "package_name": "com.appifyai.makxOutfit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "210010519557-guvb5e06l31snpp62a9l5oqfpbu20da1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.makxOutfit",
+            "certificate_hash": "c09b2367960fc560091ebaaa72373c9dcef5f2be"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJguMBgf1J_DLIeS7IImZr4PckX2mQ4n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "210010519557-d5ksiq87tp91lkjvnuthalala8qocqqp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "210010519557-2a5apf1jjel6t2flpmcbavq020h2bikd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appifyai.beardbro"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210010519557:android:dc2319fa52cfb863be846c",
+        "android_client_info": {
+          "package_name": "com.appifyai.razikExtreme"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "210010519557-4h7rt9ockmrohhkummjob3ouukt2vih1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.razikExtreme",
+            "certificate_hash": "4760f08c02055aefa5570080ac6c4f429b688fd4"
+          }
+        },
+        {
+          "client_id": "210010519557-is84st8edd5dndamfllev4ku07t5sbmt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.razikExtreme",
+            "certificate_hash": "4c120128f9f95246e9465f86bc27e76786d051b5"
+          }
+        },
+        {
+          "client_id": "210010519557-moo3dn24dgt7e6uaibiq0co23l358hf9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.razikExtreme",
+            "certificate_hash": "5074872652a50fe586f56e39175388a54aaee586"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJguMBgf1J_DLIeS7IImZr4PckX2mQ4n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "210010519557-d5ksiq87tp91lkjvnuthalala8qocqqp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "210010519557-2a5apf1jjel6t2flpmcbavq020h2bikd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appifyai.beardbro"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210010519557:android:e5505941f65ef679be846c",
+        "android_client_info": {
+          "package_name": "com.appifyai.thulasiJawliStore"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "210010519557-2jj9t2gjh3cca94ptm5ihu9dn0ekq2m1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.thulasiJawliStore",
+            "certificate_hash": "2e9404a540d143f1cb095a15f63beb869b4601eb"
+          }
+        },
+        {
+          "client_id": "210010519557-9enf53bmmhionrfcnf2dlbj7ijlsupp8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.appifyai.thulasiJawliStore",
+            "certificate_hash": "4760f08c02055aefa5570080ac6c4f429b688fd4"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJguMBgf1J_DLIeS7IImZr4PckX2mQ4n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "210010519557-d5ksiq87tp91lkjvnuthalala8qocqqp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "210010519557-2a5apf1jjel6t2flpmcbavq020h2bikd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appifyai.beardbro"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,64 @@
+name: Application Build
+on:
+  push:
+    branches: [ main ]
+defaults:
+ run:
+  working-directory: ../
+jobs:
+  build:
+    name: Build Flutter Application
+    runs-on: macos-latest
+    timeout-minutes: 720
+    steps:
+      - uses: actions/checkout@v3
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.0'
+          bundler-cache: true
+      - name: Change cocoapods version
+        run: gem uninstall cocoapods && gem install cocoapods -v 1.14.3
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.16.1'
+          cache: true
+      - run: flutter doctor -v
+      - name: Setup key
+        uses: webfactory/ssh-agent@v0.7.0
+        with:
+          ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY}}
+      - name: AWS Setup
+        run: |
+          curl "https://awscli.amazonaws.com/AWSCLIV2.pkg" -o "AWSCLIV2.pkg"
+          sudo installer -pkg AWSCLIV2.pkg -target /
+          which aws
+          aws --version
+          aws configure set aws_access_key_id ${aws_access_key_id}
+          aws configure set aws_secret_access_key ${aws_secret_access_key}
+          aws configure set region ${aws_region}
+          aws s3 cp ${source:-.} ${dest} --no-progress --recursive
+        env:
+          command: cp
+          source: ${{ secrets.S3_PATH }}
+          dest: ./assets
+          AWS_CONFIG_FILE: /Users/runner/work/app_template/app_template/.aws/config
+          aws_access_key_id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws_secret_access_key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws_region: ${{ secrets.AWS_REGION }}
+          flags: --recursive
+      - name: Build Apps
+        run: sh assets/ios/init.sh
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ secrets.GOOGLE_APPLICATION_CREDENTIALS }}
+          MATCH_GIT_URL: ${{ secrets.MATCH_GIT_URL }}
+          MATCH_PASSWORD: ${{ secrets.MATCH_PASSWORD }}
+          MATCH_GIT_BASIC_AUTHORIZATION: ${{ secrets.MATCH_GIT_BASIC_AUTHORIZATION }}
+          MATCH_USERNAME: ${{ secrets.MATCH_USERNAME }}
+          APP_STORE_CONNECT_API_KEY_KEY_ID: ${{ secrets.APP_STORE_CONNECT_API_KEY_KEY_ID }}
+          APP_STORE_CONNECT_API_KEY_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_API_KEY_ISSUER_ID }}
+          APP_STORE_CONNECT_API_KEY_KEY_CONTENT: ${{ secrets.APP_STORE_CONNECT_API_KEY_KEY_CONTENT }}
+          PROVISIONING_PROFILE_SPECIFIER: ${{ secrets.PROVISIONING_PROFILE_SPECIFIER }}
+          CI: ${{ secrets.CI }}
+          FASTLANE_USER: ${{ secrets.FASTLANE_USER }}
+          ITC_TEAM_ID: ${{ secrets.ITC_TEAM_ID }}
+          TEAM_ID: ${{ secrets.TEAM_ID }}

@@ -1,0 +1,7 @@
+
+
+input : {
+    vendorId : 1060,
+    isNewArrival : true,
+    isDiscount : true,
+}
